@@ -4,7 +4,7 @@ We don't have a UI to configure the system, you should write a config
 file. Frankly, that's the way, that works best for automation.
 
 We have a [JSON API](JSON API) (also suitable as poor man's Web UI). It's possible to make any custom
-Web UI to view your status.  
+Web UI to view your status.
 You may want to set up `HOST` and `PORT`
 environment variables, they default to `localhost` and `3000`.
 
@@ -27,7 +27,7 @@ implemented.
 
 We don't use repeated notifications. They're useless. We send one
 notification when the problem arises and the second -- when it's OK
-again.  
+again.
 We use system sendmail and support sending notifications to several addresses.
 
 If no email address is provided for a check, this check does not
