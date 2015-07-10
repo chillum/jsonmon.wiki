@@ -5,7 +5,7 @@ This is not really an API: for now, it supports only `GET /`
 ```json
 [
   {
-    "name" "Yandex",
+    "name": "Yandex",
     "web": "https://ya.ru",
     "failed": false
   },
