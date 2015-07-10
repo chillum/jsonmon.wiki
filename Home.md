@@ -28,7 +28,7 @@ implemented.
 We don't use repeated notifications. They're useless. We send one
 notification when the problem arises and the second -- when it's OK
 again.
-We use system sendmail and support sending notifications to several addresses.
+We support sending notifications to several addresses.
 
 If no email address is provided for a check, this check does not
 notify by email, but still writes to the log (on stdout).
