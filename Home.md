@@ -3,7 +3,7 @@ jsonmon was designed to be simple, lightweight and easy to configure as possible
 We don't have a UI to configure the system, you should write a config
 file. Frankly, that's the way, that works best for automation.
 
-We have a [JSON API](API.md) (also suitable as poor man's Web UI). It's possible to make any custom
+We have a [JSON API](JSON API) (also suitable as poor man's Web UI). It's possible to make any custom
 Web UI to view your status.  
 You may want to set up `HOST` and `PORT`
 environment variables, they default to `localhost` and `3000`.
