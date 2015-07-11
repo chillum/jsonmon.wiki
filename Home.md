@@ -1,5 +1,7 @@
 jsonmon was designed to be simple, lightweight and easy to configure as possible.
 
+We don't store history in a database. We just do checks and notify when they're failed or fixed.
+
 We don't have a UI to configure the system, you should write a config
 file. Frankly, that's the way, that works best for automation.
 
