@@ -21,17 +21,6 @@ it will be requested. Web check succeeds only if URL returns HTTP status code 20
 Shell checks use only one attempt. They're considered successful or failed
 based on the return code.
 
-Repeat timeout is specified in seconds and defaults to `60`. It would be
-nice to parse dates like `10s`, `3.5m` and `0.5h` but this is not yet
-implemented.
-
 We don't use repeated notifications. They're useless. We send one
 notification when the problem arises and the second -- when it's OK
 again.
-We support sending notifications to several addresses.
-
-If no email address is provided for a check, this check does not
-notify by email, but still writes to the log (on stdout).
-
-The `name` check parameter is optional and intended to be a human-readable
-description to show instead of the actual URL/command.
