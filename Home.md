@@ -7,8 +7,6 @@ file. Frankly, that's the way, that works best for automation.
 
 We have a [JSON API](JSON API) (also suitable as poor man's Web UI). It's possible to make any custom
 Web UI to view your status.
-You may want to set up `HOST` and `PORT`
-environment variables, they default to `localhost` and `3000`.
 
 We support only two types of checks: shell and Web. You can make any
 checks with this system by using [Ansible](http://docs.ansible.com),
