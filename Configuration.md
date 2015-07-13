@@ -12,9 +12,6 @@ The `config.yml` should be located in current directory
 
 - shell:  ping -t 1 192.168.6.1
   repeat: 2
-  notify:
-    - me@localhost
-    - sales@server
 ```
 
 #### Specification
@@ -23,8 +20,9 @@ The `config.yml` should be located in current directory
 * `web`: URL for a Web check
 * `shell`: shell check command
 * `repeat`: seconds between re-checking; defaults to `60`
-* `notify`: email address(es) to send notifications  
-If nothing specified, will not alert check status by mail, but still writes it it log
+* `notify`: email address to send notifications  
+If nothing specified, will not alert check status by mail, but still writes it it log  
+In order to use multiple addresses, use `/etc/aliases`
 
 #### Notes
 
