@@ -1,5 +1,5 @@
 * configure a MTA (Postfix, Exim) to deliver your mail
-* install [Git](http://git-scm.com/download) and [Node.js](https://nodejs.org)
+* install [Git](http://git-scm.com/download) and [Node.js](https://nodejs.org) 0.12 or greater
 * `git clone https://github.com/chillum/jsonmon.git; cd jsonmon; npm install`
 * create a [configuration](https://github.com/chillum/jsonmon/wiki/Configuration) file
 * launch it:
