@@ -3,5 +3,5 @@
 * `git clone https://github.com/chillum/jsonmon.git; cd jsonmon; npm install`
 * create a [configuration](https://github.com/chillum/jsonmon/wiki/Configuration) file
 * launch it:
-  * try `node server.js` to assure, everything works
+  * try `node --harmony server.js` to assure, everything works
   * use the [systemd service](https://github.com/chillum/jsonmon/blob/master/examples/jsonmon.service) (modify this file to suit your needs)
