@@ -1,5 +1,3 @@
-The `config.yml` should be located in current directory
-
 #### Example
 
 ```yaml
