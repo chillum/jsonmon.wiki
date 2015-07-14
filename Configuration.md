@@ -31,4 +31,4 @@ If nothing specified, will not alert check status by mail, but still writes it i
 
 Web check succeeds only if URL returns HTTP status code 200.
 
-Shell checks use only one attempt. They're considered successful or failed based on the return code.
+Shell checks are considered successful or failed based on the return code.
