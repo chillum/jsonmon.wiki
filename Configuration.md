@@ -21,7 +21,7 @@
 * `web`: URL for a Web check
 * `shell`: shell check command
 * `repeat`: seconds between re-checking; defaults to `60`
-* `notify`: email address to send notifications  
+* `notify`: email address(es) to send notifications  
 If nothing specified, will not alert check status by mail, but still writes it it log  
 
 #### Notes
