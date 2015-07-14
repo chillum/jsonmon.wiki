@@ -29,6 +29,6 @@ If nothing specified, will not alert check status by mail, but still writes it i
 
 #### Notes
 
-Web checks are hardcoded to use three attempts in a row. This is a sane default, we may make a configuration variable of this when it will be requested. Web check succeeds only if URL returns HTTP status code 200.
+Web check succeeds only if URL returns HTTP status code 200.
 
 Shell checks use only one attempt. They're considered successful or failed based on the return code.
