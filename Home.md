@@ -10,7 +10,6 @@ Web UI to view your status.
 We support only two types of checks: shell and Web. You can make any
 checks with this system by using [Ansible](http://docs.ansible.com),
 shell scripts or other tool of your choice. If you need a complex Web check, you may want to use
-[PhantomJS](http://phantomjs.org) or
-[Selenium](http://www.seleniumhq.org) scenarios.
+[PhantomJS](http://phantomjs.org) scenarios.
 
 We don't have a UI to configure the system, you should write a [configuration file](Configuration).
