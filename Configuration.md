@@ -24,14 +24,13 @@
 #### Specification
 
 * `name`: human-readable description to show instead of the actual URL/command (optional)
-* `web`: URL for a Web check  
-Web check succeeds only if URL returns HTTP status code 200
 * `shell`: shell check command  
 Shell checks are considered successful or failed based on the return code
+* `web`: URL for a Web check  
+* `return`: HTTP response code to match for success; `200` by default
 * `match`: a regexp to match in output  
 Web checks match against the web page  
 Shell checks match against `stdout` and `stderr`
-* `return`: HTTP response code to match for success; `200` by default
 * `tries`: if the check fails, try it N times until success  
 If that's not specified, we use one attempt per run
 * `repeat`: seconds between re-checking; defaults to `60`
