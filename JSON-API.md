@@ -1,6 +1,6 @@
-This is not really an API: for now, it supports only `GET /`
+### `GET /`
 
-### Output example
+#### Output example
 
 ```json
 [
@@ -22,7 +22,7 @@ This is not really an API: for now, it supports only `GET /`
 ]
 ```
 
-### Specification
+#### Specification
 
 * `name`: Human-readable description (optional)
 * `web`: Web check URL
@@ -31,3 +31,14 @@ This is not really an API: for now, it supports only `GET /`
 * `since`: Last status change timestamp: that is the time, check
   flickered between failed and non-failed status.  
   If the check is up all the time since application (re)started, there is no `since` field
+
+### GET /version
+
+```yaml
+{
+  "jsonmon": "1.0",
+  "runtime": "go1.3.3",
+  "os": "darwin",
+  "arch": "amd64"
+}
+```
