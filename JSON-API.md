@@ -34,7 +34,7 @@
 
 ### GET /version
 
-```yaml
+```json
 {
   "jsonmon": "1.0",
   "runtime": "go1.3.3",
