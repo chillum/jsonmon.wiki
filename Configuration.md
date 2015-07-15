@@ -1,20 +1,24 @@
 #### Example
 
 ```yaml
-- name:    Yandex
-  web:     https://ya.ru
-  match:   Найти
-  tries:   3
+- name:   Yandex
+  web:    https://ya.ru
+  match:  Найти # Regexp to match in response.
+  tries:  3     # Optional attempts number.
 
-- web:     http://192.168.6.1
-  repeat:  10
-  notify:  me@localhost
+- web:    http://192.168.6.1
+  repeat: 10
+  return: 301  # Should return HTTP 301.
+  notify: me@localhost
 
-- shell:  ping -t 1 192.168.6.1
+- shell:  ping -c 1 192.168.6.1
   repeat: 2
   notify:
     - me@localhost
     - sales@server
+
+# This check fails if ping succeeds:
+- shell:  ping -c 1 192.168.7.1; [ $? = 1 -o $? = 2 ]
 ```
 
 #### Specification
@@ -27,6 +31,7 @@ Shell checks are considered successful or failed based on the return code
 * `match`: a regexp to match in output  
 Web checks match against the web page  
 Shell checks match against `stdout` and `stderr`
+* `return`: HTTP response code to match for success; `200` by default
 * `tries`: if the check fails, try it N times until success  
 If that's not specified, we use one attempt per run
 * `repeat`: seconds between re-checking; defaults to `60`
