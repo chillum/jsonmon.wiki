@@ -4,8 +4,7 @@ We don't store history in a database. We just do checks and notifications.
 We send one notification when the problem arises and the second -- when it's OK again.  
 We use system MTA at `/usr/sbin/sendmail`.
 
-We have a [JSON API](JSON API) (also suitable as poor man's Web UI). It's possible to make any custom
-Web UI to view your status.
+We have a [JSON API](JSON API). It's possible to make any custom Web UI to view your status.
 
 We support only two types of checks: shell and Web. You can make any
 checks with this system by using [Ansible](http://docs.ansible.com),
