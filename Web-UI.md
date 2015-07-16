@@ -1,0 +1,25 @@
+We have a very simplistic Web UI for jsonmon. It's very simplistic, almost sure, you will want to tweak the appearence.
+
+It's an AngularJS app, so it's deployed as static HTML file.
+
+It auto-reloads the server response once in 5 seconds. That is: no need to manually refresh the page.
+
+### Installation
+1. `git clone https://github.com/chillum/jsonmon-ui /etc/jsonmon/jsonmon-ui`
+
+2. Install [nginx](http://nginx.org) and configure a server as follows:
+```nginx
+server {
+    listen 80;
+    location = /favicon.ico {
+        log_not_found off;
+    }
+    location / {
+        root  /etc/jsonmon/jsonmon-ui/html;
+    }
+    location /api/ {
+        proxy_pass http://127.0.0.1:3000/;
+    }
+}
+```
+You may want to use basic auth, SSL, virtual host name or some other tweaking.
