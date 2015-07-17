@@ -11,6 +11,9 @@ It auto-reloads the server response once in 5 seconds. That is: no need to manua
 ```nginx
 server {
     listen 80;
+    gzip on;
+    gzip_types text/html text/css application/javascript application/json;
+
     location = /favicon.ico {
         log_not_found off;
     }
