@@ -20,4 +20,4 @@ When it fails, we run:
 When it comes back, we run:  
 `./slack false localhost`
 
-See [slack](https://github.com/chillum/jsonmon/blob/master/examples/slack) for a real-world example
+See [slack script](https://github.com/chillum/jsonmon/blob/master/examples/slack) for a real-world example
