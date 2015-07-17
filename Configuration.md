@@ -40,4 +40,4 @@ If that's not specified, we use one attempt per run
 * `repeat`: seconds between re-checking; defaults to `60`
 * `notify`: email address(es) to send notifications  
 If nothing specified, will not alert check status by mail, but still writes it it log  
-* `alert`: [notification plugins](https://github.com/chillum/jsonmon/wiki/Notification-plugins) path
+* `alert`: [notification plug-ins](https://github.com/chillum/jsonmon/wiki/Notification-plugins) to use
