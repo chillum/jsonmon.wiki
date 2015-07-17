@@ -11,13 +11,13 @@ That is: if we have this check:
 ```yaml
 - name:   localhost
   web:    http://127.0.0.1
-  alert:  ./slack.sh
+  alert:  ./slack
 ```
 
 When it fails, we run:  
-`./slack.sh true localhost "Get http://127.0.0.1: dial tcp 127.0.0.1:80: connection refused"`
+`./slack true localhost "Get http://127.0.0.1: dial tcp 127.0.0.1:80: connection refused"`
 
 When it comes back, we run:  
-`./slack.sh false localhost`
+`./slack false localhost`
 
-See [slack.sh](https://github.com/chillum/jsonmon/blob/master/examples/slack.sh) for a real-world example
+See [slack](https://github.com/chillum/jsonmon/blob/master/examples/slack) for a real-world example
