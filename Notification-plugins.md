@@ -15,9 +15,9 @@ That is: if we have this check:
 ```
 
 When it fails, we run:  
-`./slack.sh true "Get http://127.0.0.1: dial tcp 127.0.0.1:80: connection refused"`
+`./slack.sh true localhost "Get http://127.0.0.1: dial tcp 127.0.0.1:80: connection refused"`
 
 When it comes back, we run:  
-`./slack.sh false`
+`./slack.sh false localhost`
 
 See [slack.sh](https://github.com/chillum/jsonmon/blob/master/examples/slack.sh) for a real-world example
