@@ -1,4 +1,4 @@
-We support custom notifications, that is: not only by mail.
+jsonmon 1.1 or greater supports custom notifications, that is: not only by mail.
 
 In order to use that, you will need to write a plug-in.  
 Essentialy, that's a script or a program that accepts three arguments:
