@@ -9,6 +9,7 @@
 - web:    http://192.168.6.1
   repeat: 10
   return: 301  # Should return HTTP 301.
+  alert:  ./slack.sh
   notify: me@localhost
 
 - shell:  ping -c 1 192.168.6.1
@@ -16,6 +17,9 @@
   notify:
     - me@localhost
     - sales@server
+  alert:
+    - ./slack.sh
+    - ./sms.sh
 
 # This check fails if ping succeeds:
 - shell:  ping -c 1 192.168.7.1; [ $? = 1 -o $? = 2 ]
@@ -36,3 +40,4 @@ If that's not specified, we use one attempt per run
 * `repeat`: seconds between re-checking; defaults to `60`
 * `notify`: email address(es) to send notifications  
 If nothing specified, will not alert check status by mail, but still writes it it log  
+* `alert`: [notification plugins](https://github.com/chillum/jsonmon/wiki/Notification-plugins) path
