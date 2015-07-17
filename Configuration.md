@@ -9,7 +9,7 @@
 - web:    http://192.168.6.1
   repeat: 10
   return: 301  # Should return HTTP 301.
-  alert:  ./slack.sh
+  alert:  ./slack
   notify: me@localhost
 
 - shell:  ping -c 1 192.168.6.1
@@ -18,8 +18,8 @@
     - me@localhost
     - sales@server
   alert:
-    - ./slack.sh
-    - ./sms.sh
+    - ./slack
+    - ./sms
 
 # This check fails if ping succeeds:
 - shell:  ping -c 1 192.168.7.1; [ $? = 1 -o $? = 2 ]
