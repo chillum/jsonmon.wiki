@@ -12,7 +12,7 @@ It auto-reloads the server response once in 5 seconds. That is: no need to manua
 server {
     listen 80;
     gzip on;
-    gzip_types text/html text/css application/javascript application/json;
+    gzip_types application/javascript application/json text/css;
 
     location = /favicon.ico {
         log_not_found off;
