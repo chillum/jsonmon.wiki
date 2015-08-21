@@ -15,7 +15,7 @@ server {
     gzip            on;
     gzip_types      application/javascript application/json text/css;
     gzip_proxied    any;
-    gzip_min_length 200;
+    gzip_min_length 150;
 
     add_header X-Frame-Options "DENY" always;
     add_header X-XSS-Protection "1; mode=block" always;
