@@ -17,8 +17,8 @@ server {
     gzip_proxied    any;
     gzip_min_length 200;
 
-    add_header X-XSS-Protection "1; mode=block" always;
     add_header X-Frame-Options "DENY" always;
+    add_header X-XSS-Protection "1; mode=block" always;
     add_header X-Content-Type-Options "nosniff" always;
 
     location = /favicon.ico {
