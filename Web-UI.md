@@ -11,14 +11,17 @@ It auto-reloads the server response once in 5 seconds. That is: no need to manua
 ```nginx
 server {
     listen 80;
-    gzip on;
-    gzip_types application/javascript application/json text/css;
+
+    gzip            on;
+    gzip_types      application/javascript application/json text/css;
+    gzip_proxied    any;
+    gzip_min_length 150;
 
     location = /favicon.ico {
         log_not_found off;
     }
     location / {
-        root  /etc/jsonmon/jsonmon-ui/html;
+        root /etc/jsonmon/jsonmon-ui/html;
     }
     location /api/ {
         proxy_pass http://127.0.0.1:3000/;
