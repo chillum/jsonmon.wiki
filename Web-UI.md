@@ -15,7 +15,7 @@ server {
     gzip            on;
     gzip_types      application/javascript application/json text/css;
     gzip_proxied    any;
-    gzip_min_length 150;
+    gzip_min_length 200;
 
     location = /favicon.ico {
         log_not_found off;
