@@ -1,4 +1,3 @@
-[![Build Status](https://travis-ci.org/chillum/jsonmon.svg?branch=master)](https://travis-ci.org/chillum/jsonmon)
 * supported platform: Unix (we require `/bin/sh` and `/usr/sbin/sendmail`)
 * configure a MTA (Postfix, Exim) to deliver your mail
 * install [Git](http://git-scm.com/download)
