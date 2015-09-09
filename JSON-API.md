@@ -36,7 +36,7 @@
 
 ```json
 {
-  "jsonmon": "1.0",
+  "jsonmon": "1.2.3",
   "runtime": "go1.3.3",
   "os": "darwin",
   "arch": "amd64"
