@@ -7,8 +7,6 @@ We use system MTA at `/usr/sbin/sendmail`.
 We have a [JSON API](JSON API). It's possible to make any custom Web UI to view your status.
 
 We support only two types of checks: shell and Web. You can make any
-checks with this system by using [Ansible](http://docs.ansible.com),
-shell scripts or other tool of your choice. If you need a complex Web check, you may want to use
-[PhantomJS](http://phantomjs.org) scenarios.
+checks with this system by using scripts or other tools of your choice.
 
 We don't have a UI to configure the system, you should write a [configuration file](Configuration).
