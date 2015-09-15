@@ -1,4 +1,4 @@
-We have a very simplistic example Web UI for jsonmon. Almost sure, you will want to tweak the appearence.
+We have a very simplistic example Web UI for jsonmon.
 
 It's an AngularJS app, so it's deployed as static HTML file.
 
