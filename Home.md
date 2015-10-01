@@ -1,4 +1,4 @@
-### jsonmon: quick and simple monitoring and alerting system
+## jsonmon monitoring and alerting system
 
 jsonmon was designed to be simple, lightweight and easy to configure as possible.
 
