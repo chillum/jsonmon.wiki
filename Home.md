@@ -1,3 +1,6 @@
+# jsonmon
+### Quick and simple monitoring and alerting system
+
 jsonmon was designed to be simple, lightweight and easy to configure as possible.
 
 We don't store history in a database. We just do checks and notifications.  
