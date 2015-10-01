@@ -8,7 +8,7 @@
 
 - web:    http://192.168.6.1
   repeat: 10
-  return: 403  # Should return HTTP 403.
+  return: 401  # Should return HTTP 401.
   alert:  ./slack
   notify: me@localhost
 
