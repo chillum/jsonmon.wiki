@@ -8,4 +8,4 @@
   feel free to use any other file name and path
 * launch it:
   * try `cd /etc/jsonmon && jsonmon config.yml` to assure, everything works
-  * use the [systemd service](https://github.com/chillum/jsonmon/blob/master/examples/jsonmon.service) (modify this file to suit your needs)
+  * set up the service: see the examples for [Linux](https://github.com/chillum/jsonmon/blob/master/examples/jsonmon.service) and [OS X](https://github.com/chillum/jsonmon/blob/master/examples/jsonmon.plist)
