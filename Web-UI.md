@@ -20,9 +20,9 @@ server {
     location / {
         root        /etc/jsonmon/jsonmon-ui/html;
         try_files   $uri $uri/index.html @api;
-        add_header  X-XSS-Protection "1; mode=block" always;
-        add_header  X-Frame-Options "DENY" always;
         add_header  X-Content-Type-Options "nosniff" always;
+        add_header  X-Frame-Options "DENY" always;
+        add_header  X-XSS-Protection "1; mode=block" always;
     }
     location @api {
         proxy_pass  http://127.0.0.1:3000;
