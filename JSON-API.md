@@ -1,4 +1,5 @@
-### `GET /`
+### `GET /status`
+In 1.0 this was `GET /`
 
 #### Output example
 
