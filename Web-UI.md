@@ -17,9 +17,6 @@ server {
     gzip_proxied    any;
     gzip_min_length 150;
 
-    location = /favicon.ico {
-        log_not_found off;
-    }
     location / {
         root        /etc/jsonmon/jsonmon-ui/html;
         try_files   $uri $uri/index.html @api;
