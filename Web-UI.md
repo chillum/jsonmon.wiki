@@ -28,8 +28,6 @@ server {
         add_header  X-Content-Type-Options "nosniff" always;
     }
     location @api {
-        add_header  X-XSS-Protection "1; mode=block" always;
-        add_header  X-Frame-Options "DENY" always;
         proxy_pass  http://127.0.0.1:3000;
     }
 }
