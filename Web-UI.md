@@ -30,3 +30,5 @@ server {
 }
 ```
 You may want to use basic auth, SSL, virtual host name or some other tweaking.
+
+You may also want to put your `favicon.ico` to the `html` directory.
