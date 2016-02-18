@@ -32,3 +32,5 @@ server {
 You may want to use basic auth, SSL, virtual host name or some other tweaking.
 
 You may also want to put your `favicon.ico` to the `html` directory.
+
+If deploying jsonmon-ui and jsonmon without Internet access, you will want to download [AngularJS 1](https://angularjs.org) and correct the path in `index.html`.
