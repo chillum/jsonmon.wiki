@@ -37,8 +37,8 @@ In 1.0 this was `GET /`
 
 ```json
 {
-  "jsonmon": "2.0.6",
-  "runtime": "go1.6",
+  "jsonmon": "2.0.7",
+  "runtime": "go1.6.2",
   "os": "darwin",
   "arch": "amd64"
 }
