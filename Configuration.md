@@ -38,7 +38,8 @@ Web checks match against the web page
 Shell checks match against `stdout` and `stderr`
 * `tries`: if the check fails, try it N times until success  
 If that's not specified, we use one attempt per run
-* `repeat`: seconds between re-checking; defaults to `30`  
+* `repeat`: seconds between checks; defaults to `30`  
+This is the time between last check finished and the new one to start  
 Prior to 1.3 the default was `60`
 * `notify`: email address(es) to send notifications  
 If nothing specified, will not alert check status by mail, but still writes it in log  
