@@ -42,5 +42,5 @@ If that's not specified, we use one attempt per run
 This is the time between last check finished and the new one to start  
 Prior to 1.3 the default was `60`
 * `notify`: email address(es) to send notifications  
-If nothing specified, will not mail check's status, but still write it in log  
+If nothing specified, will not mail check's status (you can find it in logs)  
 * `alert`: [notification plug-ins](https://github.com/chillum/jsonmon/wiki/Notification-plugins) to use
