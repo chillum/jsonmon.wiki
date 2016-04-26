@@ -28,8 +28,8 @@
 #### Specification
 
 * `name`: human-readable description to show instead of the actual URL/command (optional)
-* `shell`: shell check command  
-Shell checks are considered successful or failed based on the return code
+* `shell`: shell command  
+Shell checks are considered successful or failed based on the return code (`0` is success)
 * `web`: URL for a Web check
 * `return`: HTTP response code to match for success; `200` by default  
   Please note that HTTP redirects are followed: on redirect this is the code of the target page
