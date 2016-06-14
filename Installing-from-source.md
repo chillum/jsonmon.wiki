@@ -3,7 +3,7 @@
 * install [Git](http://git-scm.com/download)
 * install [Go runtime](http://golang.org/doc/install) (1.5 or greater)
 * set [`GOPATH`](http://golang.org/doc/code.html#GOPATH)
-* `go get github.com/chillum/jsonmon`
+* `go get -u github.com/chillum/jsonmon`
 * create a [configuration](https://github.com/chillum/jsonmon/wiki/Configuration) file at `/etc/jsonmon/config.yml`  
   feel free to use any other file name and path
 * launch it:
