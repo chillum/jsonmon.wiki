@@ -19,7 +19,7 @@
     - me
     - sales@server
   alert:
-    - ./slack
+    - /usr/local/libexec/slack
     - ./sms
 
 # This check fails if ping succeeds:
