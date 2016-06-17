@@ -39,7 +39,7 @@ Web checks match against the web page
 Shell checks match against `stdout` and `stderr`
 * `tries`: if the check fails, try it N times until success  
 If that's not specified, we use one attempt per run
-* `sleep`: optional seconds to sleep between re-tries (see above), since 2.1
+* `sleep`: optional seconds to sleep between `tries`, since 2.1
 * `repeat`: seconds between checks; defaults to `30`  
 This is the time between last check finished and the new one to start  
 Prior to 1.3 the default was `60`
