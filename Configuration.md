@@ -16,7 +16,7 @@
 - shell:  ping -c 1 192.168.6.1
   repeat: 2    # Seconds between checks.
   notify:
-    - me@localhost
+    - me
     - sales@server
   alert:
     - ./slack
