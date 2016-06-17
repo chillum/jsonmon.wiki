@@ -8,13 +8,13 @@
   sleep:  5     # Seconds between tries.
 
 - web:    http://192.168.6.1
-  repeat: 10
+  repeat: 10   # Seconds between checks.
   return: 401  # Should return HTTP 401.
   alert:  ./slack
   notify: me@localhost
 
 - shell:  ping -c 1 192.168.6.1
-  repeat: 2    # Seconds between checks.
+  repeat: 2
   notify:
     - me
     - sales@server
