@@ -19,8 +19,8 @@
     - me
     - sales@server
   alert:
-    - /usr/local/libexec/slack
-    - ./sms
+    - ./slack
+    - /usr/local/libexec/sms
 
 # This check fails if ping succeeds:
 - shell:  ping -c 1 192.168.7.1; [ $? = 1 -o $? = 2 ]
