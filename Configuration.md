@@ -14,7 +14,7 @@
   notify: me@localhost
 
 - shell:  ping -c 1 192.168.6.1
-  repeat: 2
+  repeat: 2    # Seconds between checks.
   notify:
     - me@localhost
     - sales@server
