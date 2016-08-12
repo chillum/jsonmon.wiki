@@ -16,7 +16,7 @@
 - shell:  ping -c 1 192.168.6.1
   repeat: 2
   notify: me, sales@server
-  alert: /usr/local/libexec/sms
+  alert:  /usr/local/libexec/sms
 
 # This check fails if ping succeeds:
 - shell:  ping -c 1 192.168.7.1; [ $? = 1 -o $? = 2 ]
