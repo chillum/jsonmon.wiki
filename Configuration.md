@@ -15,12 +15,8 @@
 
 - shell:  ping -c 1 192.168.6.1
   repeat: 2
-  notify:
-    - me
-    - sales@server
-  alert:
-    - ./slack
-    - /usr/local/libexec/sms
+  notify: me, sales@server
+  alert: /usr/local/libexec/sms
 
 # This check fails if ping succeeds:
 - shell:  ping -c 1 192.168.7.1; [ $? = 1 -o $? = 2 ]
@@ -45,4 +41,5 @@ This is the time between last check finished and the new one to start
 Prior to 1.3 the default was `60`
 * `notify`: email address(es) to send notifications  
 If nothing specified, will not mail check's status (you can find it in logs)  
-* `alert`: [notification plug-ins](https://github.com/chillum/jsonmon/wiki/Notification-plugins) to use
+* `alert`: [notification plug-in](https://github.com/chillum/jsonmon/wiki/Notification-plugins) to use  
+Use a shell script to stack multiple notification plugins together
