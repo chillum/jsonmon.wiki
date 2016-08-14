@@ -4,7 +4,7 @@ jsonmon was designed to be simple, lightweight and easy to configure as possible
 
 We don't store history in a database. We just do checks and notifications.  
 We send one notification when the problem arises and the second – when it's OK again.  
-We use system MTA at `/usr/sbin/sendmail` and your [custom scripts](Notification plugins).
+We use system MTA at `/usr/sbin/sendmail` and your [custom scripts](Notification-plugins).
 
 We have a [RESTful API](RESTful-API) for displaying the checks' status.  
 It's possible to make any custom Web&nbsp;UI. Or to use [this one](Web-UI).
