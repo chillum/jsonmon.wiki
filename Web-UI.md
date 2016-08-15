@@ -5,7 +5,7 @@ It's an AngularJS app, so it's deployed as static HTML file.
 It auto-reloads the server response once in 5 seconds. That is: no need to manually refresh the page.
 
 ### Installation
-1. `git clone https://github.com/chillum/jsonmon-ui /etc/jsonmon/jsonmon-ui`
+1. `git clone https://github.com/chillum/jsonmon-ui /var/www/jsonmon/jsonmon`
 
 2. Install [nginx](http://nginx.org) and configure a server as follows:
 ```nginx
@@ -18,7 +18,7 @@ server {
     gzip_min_length 150;
 
     location / {
-        root        /etc/jsonmon/jsonmon-ui/html;
+        root        /var/www/jsonmon/html;
         try_files   $uri $uri/index.html @api;
         add_header  X-Content-Type-Options "nosniff";
         add_header  X-Frame-Options "DENY";
