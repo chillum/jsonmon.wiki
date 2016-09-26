@@ -1,6 +1,4 @@
-We provide a very simplistic example Web UI for [jsonmon](https://github.com/chillum/jsonmon/wiki).
-
-It's an AngularJS app, so it's deployed as static HTML file.
+We provide a very simplistic example Web UI for [jsonmon](https://github.com/chillum/jsonmon/wiki). It just displays the checks and their statuses.
 
 It auto-reloads the server response once in 5 seconds. That is: no need to manually refresh the page.
 
