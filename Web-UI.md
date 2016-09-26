@@ -4,7 +4,14 @@ It's an AngularJS app, so it's deployed as static HTML file.
 
 It auto-reloads the server response once in 5 seconds. That is: no need to manually refresh the page.
 
-### Installation
+From jsonmon v3.1 the Web UI is bundled with the program, i.e. works out of the box.  
+Nevertheless, you may want to install the Web UI on nginx. Reasons:
+
+* nginx supports SSL, HTTP basic auth and compressing the pages
+* you may want to deploy a modified copy of the Web UI
+
+### nginx configuration
+
 1. `git clone https://github.com/chillum/jsonmon-ui /var/www/jsonmon`
 
 2. Install [nginx](http://nginx.org) and configure a server as follows:
