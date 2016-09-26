@@ -5,7 +5,7 @@
 * Set [`GOPATH`](http://golang.org/doc/code.html#GOPATH)
 * `go get -u github.com/chillum/jsonmon`
 * Create a [configuration file](https://github.com/chillum/jsonmon/wiki/Configuration) at `/etc/jsonmon/config.yml`  
-  Feel free to use any other file name and path
+  (feel free to use any other file name and path)
 * Launch it:
   * Try `jsonmon /etc/jsonmon/config.yml` to assure, everything works;  
     Unless you set `HOST` and `PORT` env. variables it should be accessible at [http://localhost:3000](http://localhost:3000)
