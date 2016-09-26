@@ -1,4 +1,4 @@
-* Configure a MTA (Postfix, Exim) to deliver your mail (only if you need mail notifications)
+* Configure a MTA (Postfix, Exim) to deliver your mail, if you need mail notifications
 * Download jsonmon for your system:
   * Linux: [x86-64](https://github.com/chillum/jsonmon/releases/download/v3.1/linux_amd64.zip) (recommended) or [i386](https://github.com/chillum/jsonmon/releases/download/v3.1/linux_386.zip)
   * [macOS](https://github.com/chillum/jsonmon/releases/download/v3.1/mac.zip) (10.7 or greater)
