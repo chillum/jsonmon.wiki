@@ -1,4 +1,4 @@
-We have a very simplistic example Web UI for [jsonmon](https://github.com/chillum/jsonmon/wiki).
+We provide a very simplistic example Web UI for [jsonmon](https://github.com/chillum/jsonmon/wiki).
 
 It's an AngularJS app, so it's deployed as static HTML file.
 
