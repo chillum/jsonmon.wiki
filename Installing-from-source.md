@@ -9,4 +9,4 @@
 * Launch it:
   * Try `jsonmon /etc/jsonmon/config.yml` to assure, everything works;  
     Unless you set `HOST` and `PORT` env. variables it should be accessible at [http://localhost:3000](http://localhost:3000)
-  * Set up the service: see the examples for [Linux](https://github.com/chillum/jsonmon/blob/master/examples/jsonmon.service) and [macOS](https://github.com/chillum/jsonmon/blob/master/examples/jsonmon.plist)
+  * Set up the service: see examples for [Linux](https://github.com/chillum/jsonmon/blob/master/examples/jsonmon.service) and [macOS](https://github.com/chillum/jsonmon/blob/master/examples/jsonmon.plist)
