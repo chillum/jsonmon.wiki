@@ -1,4 +1,4 @@
-* Supported platform: Unix (we require `/bin/sh` and `/usr/sbin/sendmail`)
+* Supported platform: Unix (we use `/bin/sh` and `/usr/sbin/sendmail`)
 * Configure a MTA (Postfix, Exim) to deliver your mail (if you need mail notifications)
 * Install [Git](http://git-scm.com/download)
 * Install [Go runtime](http://golang.org/doc/install) (1.5 or greater)
