@@ -25,6 +25,8 @@ server {
 }
 ```
 
+You may want to use authorization, SSL, virtual host name or some other tweaking.
+
 #### To add or override some files
 
 ```nginx
@@ -47,4 +49,3 @@ server {
     }
 }
 ```
-You may want to use authorization, SSL, virtual host name or some other tweaking.
