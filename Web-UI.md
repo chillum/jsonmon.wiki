@@ -8,23 +8,19 @@ Nevertheless, you may want to install the Web UI on nginx. Reasons:
 
 ### nginx configuration
 
-1. `git clone https://github.com/chillum/jsonmon-ui /var/www/jsonmon`
-
-2. Install [nginx](http://nginx.org) and configure a server as follows:
 ```nginx
 server {
     listen 80;
 
     gzip            on;
-    gzip_types      application/javascript application/json text/css;
+    gzip_types      application/javascript application/json text/css text/plain image/x-icon;
     gzip_proxied    any;
     gzip_min_length 150;
 
     location / {
-        root        /var/www/jsonmon/html;
+        root        /var/www/jsonmon;
         try_files   $uri $uri/index.html @api;
-        add_header  X-Content-Type-Options "nosniff";
-        add_header  X-Frame-Options "DENY";
+        add_header  X-Content-Type-Options "nosniff" always;
     }
     location @api {
         proxy_pass  http://127.0.0.1:3000;
@@ -33,4 +29,4 @@ server {
 ```
 You may want to use authorization, SSL, virtual host name or some other tweaking.
 
-You may also want to put your `favicon.ico` and `robots.txt` to the `html` directory.
+You may also want to put your `favicon.ico` and `robots.txt` to the `/var/www/jsonmon` directory.
