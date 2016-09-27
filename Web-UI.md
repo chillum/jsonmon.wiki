@@ -48,5 +48,3 @@ server {
 }
 ```
 You may want to use authorization, SSL, virtual host name or some other tweaking.
-
-You may also want to put your `favicon.ico` and `robots.txt` to the `/var/www/jsonmon` directory.
