@@ -7,6 +7,5 @@
 * Create a [configuration file](https://github.com/chillum/jsonmon/wiki/Configuration) at `/etc/jsonmon/config.yml`  
   (feel free to use any other file name and path)
 * Launch it:
-  * Try `jsonmon /etc/jsonmon/config.yml` to assure, everything works;  
-    Unless you set `HOST` and `PORT` env. variables it should be accessible at [http://localhost:3000](http://localhost:3000)
+  * Try `jsonmon /etc/jsonmon/config.yml` to assure, everything works
   * Set up the service: see examples for [Linux](https://github.com/chillum/jsonmon/blob/master/examples/jsonmon.service) and [macOS](https://github.com/chillum/jsonmon/blob/master/examples/jsonmon.plist)
