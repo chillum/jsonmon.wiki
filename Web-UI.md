@@ -3,7 +3,7 @@ We provide a very simplistic Web UI for [jsonmon](https://github.com/chillum/jso
 From jsonmon v3.1 the Web UI is bundled with the program, i.e. works out of the box.  
 Nevertheless, you may want to install the Web UI on nginx. Reasons:
 
-* nginx supports SSL, HTTP basic auth and compressing the pages
+* nginx supports SSL, authorization and compressing the pages
 * you may want to deploy a modified copy of the Web UI
 
 ### nginx configuration
