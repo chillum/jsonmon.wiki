@@ -8,7 +8,7 @@ Nevertheless, you may want to install the Web UI on nginx. Reasons:
 
 ### nginx configuration
 
-#### just to proxy
+#### Just to proxy
 
 ```nginx
 server {
@@ -25,7 +25,7 @@ server {
 }
 ```
 
-#### to add or override some files
+#### To add or override some files
 
 ```nginx
 server {
