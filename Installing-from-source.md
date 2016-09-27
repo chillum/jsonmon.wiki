@@ -4,7 +4,7 @@
 * Install [Go runtime](http://golang.org/doc/install) (1.5 or greater)
 * Set [`GOPATH`](http://golang.org/doc/code.html#GOPATH)
 * `go get -u github.com/chillum/jsonmon`
-* Create a [configuration file](https://github.com/chillum/jsonmon/wiki/Configuration)
+* Create a [configuration file](https://github.com/chillum/jsonmon/wiki/Configuration) at `config.yml`
 * Launch it:
-  * Try `jsonmon /path/to/config.yml` to assure, everything works
+  * Try `jsonmon config.yml` to assure, everything works
   * Set up the service: see examples for [Linux](https://github.com/chillum/jsonmon/blob/master/examples/jsonmon.service) and [macOS](https://github.com/chillum/jsonmon/blob/master/examples/jsonmon.plist)
