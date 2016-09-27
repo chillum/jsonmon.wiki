@@ -1,7 +1,7 @@
 We provide a very simplistic Web UI for [jsonmon](https://github.com/chillum/jsonmon/wiki). It just displays the checks and their statuses. It auto-reloads the server response once in 5 seconds. That is: no need to manually refresh the page.
 
 From jsonmon v3.1 the Web UI is bundled with the program, i.e. works out of the box.  
-Nevertheless, you may want to install the Web UI on nginx. Reasons:
+Nevertheless, you may want to install the Web UI behind nginx. Reasons:
 
 * nginx supports SSL, authorization and gzip compression
 * you may want to deploy a modified copy of the Web UI
