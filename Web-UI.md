@@ -32,14 +32,15 @@ server {
     listen 80;
 
     gzip            on;
-    gzip_types      application/javascript application/json text/css text/plain image/x-icon;
+    gzip_types      application/javascript application/json
+                    text/css text/plain image/x-icon;
     gzip_proxied    any;
     gzip_min_length 150;
 
     location / {
         root        /var/www/jsonmon;
         try_files   $uri $uri/index.html @api;
-        add_header  X-Content-Type-Options "nosniff" always;
+        add_header  X-Content-Type-Options "nosniff";
     }
     location @api {
         proxy_pass  http://127.0.0.1:3000;
