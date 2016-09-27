@@ -40,7 +40,7 @@ server {
     location / {
         root        /var/www/jsonmon;
         try_files   $uri $uri/index.html @api;
-        add_header  X-Content-Type-Options "nosniff";
+        add_header  X-Content-Type-Options "nosniff" always;
     }
     location @api {
         proxy_pass  http://127.0.0.1:3000;
