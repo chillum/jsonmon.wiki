@@ -8,6 +8,25 @@ Nevertheless, you may want to install the Web UI on nginx. Reasons:
 
 ### nginx configuration
 
+#### just to proxy
+
+```nginx
+server {
+    listen 80;
+
+    gzip            on;
+    gzip_types      application/javascript application/json text/css text/plain;
+    gzip_proxied    any;
+    gzip_min_length 150;
+
+    location / {
+        proxy_pass  http://127.0.0.1:3000;
+    }
+}
+```
+
+#### to add or override some files
+
 ```nginx
 server {
     listen 80;
