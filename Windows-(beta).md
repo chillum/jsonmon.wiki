@@ -1,6 +1,6 @@
 Upon a request of our user, we may support Windows some day.
 
-Currently Windows is both usable and not complete.
+Currently jsonmon on Windows is both usable and not complete.
 
 Working parts include:
 
