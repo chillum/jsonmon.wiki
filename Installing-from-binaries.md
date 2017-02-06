@@ -2,6 +2,7 @@
 * Download jsonmon for your system:
   * Linux: [x86-64](https://github.com/chillum/jsonmon/releases/download/v3.1.3/linux_amd64.zip) (recommended) or [i386](https://github.com/chillum/jsonmon/releases/download/v3.1.3/linux_386.zip)
   * [macOS](https://github.com/chillum/jsonmon/releases/download/v3.1.3/mac.zip) (10.7 or greater)
+  * [Windows (beta)](https://github.com/chillum/jsonmon/releases/download/v3.1.3/windows.zip)
 * Create a [configuration file](https://github.com/chillum/jsonmon/wiki/Configuration) at `config.yml`
 * Launch it:
   * Try `jsonmon config.yml` to assure, everything works
