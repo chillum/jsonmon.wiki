@@ -26,7 +26,8 @@
 
 * `name`: human-readable description to show instead of the actual URL/command (optional)
 * `shell`: shell command  
-Shell checks are considered successful or failed based on the return code (`0` is success)
+Shell checks are considered successful or failed based on the return code (`0` is success)  
+This code is executed with `sh` from `%PATH%` on Windows and `/bin/sh` otherwise
 * `web`: URL for a Web check
 * `return`: HTTP response code to match for success; `200` by default  
   Please note that HTTP redirects are followed: on redirect this is the code of the target page
