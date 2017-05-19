@@ -6,4 +6,4 @@
 * Create a [configuration file](https://github.com/chillum/jsonmon/wiki/Configuration) at `config.yml`
 * Launch it:
   * Try `jsonmon config.yml` to assure, everything works
-  * Set up the service: see examples for [Linux](https://github.com/chillum/jsonmon/blob/master/examples/jsonmon.service) and [macOS](https://github.com/chillum/jsonmon/blob/master/examples/jsonmon.plist)
+  * Set up the service: see examples for [Linux](https://github.com/chillum/jsonmon/blob/master/examples/jsonmon.service), [macOS](https://github.com/chillum/jsonmon/blob/master/examples/jsonmon.plist) and [Windows](https://github.com/chillum/jsonmon/blob/master/examples/jsonmon.bat)
