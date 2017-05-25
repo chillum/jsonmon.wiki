@@ -1,8 +1,8 @@
 jsonmon official Docker image contains: Alpine Linux with busybox, curl and jsonmon.
 
 ### Usage
-* Create a [configuration file](https://github.com/chillum/jsonmon/wiki/Configuration) at `/service/jsonmon/config.yml`
-* Run it: `docker run -itp 3000:3000 --rm -v /service/jsonmon:/etc/jsonmon chillum/jsonmon`
+* create a [configuration file](https://github.com/chillum/jsonmon/wiki/Configuration) at `/service/jsonmon/config.yml`
+* `docker run -itp 3000:3000 --rm -v /service/jsonmon:/etc/jsonmon chillum/jsonmon`
 
 ### Sendmail notes
 `/usr/sbin/sendmail` for busybox assumes a SMTP relay is on `127.0.0.1:25`.  
