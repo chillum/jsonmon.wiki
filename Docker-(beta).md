@@ -1,7 +1,8 @@
 jsonmon official Docker image contains: Alpine Linux with busybox, curl and jsonmon.
 
 ### Usage
-* create a [configuration file](https://github.com/chillum/jsonmon/wiki/Configuration) at `/srv/jsonmon/config.yml`. Put additional scripts to `/srv/jsonmon` as well.
+* Create a [configuration file](https://github.com/chillum/jsonmon/wiki/Configuration) at `/srv/jsonmon/config.yml`.  
+  You may want to put additional scripts to `/srv/jsonmon` as well.
 * `docker run -p 3000:3000 --rm -v /srv/jsonmon:/etc/jsonmon chillum/jsonmon`
 
 ### Sendmail notes
