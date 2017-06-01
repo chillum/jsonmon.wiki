@@ -11,7 +11,7 @@ Be sure to provide it if you need built-in e-mail notifications.
 
 ### Customization
 
-You may want to include additional software to your custom Docker image. Example:
+You may want to include additional software to your custom Docker image. Like this:
 
 ```dockerfile
 FROM chillum/jsonmon
