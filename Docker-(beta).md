@@ -8,3 +8,14 @@ jsonmon's official Docker image contains Alpine Linux with busybox, curl and jso
 ### Sendmail notes
 `/usr/sbin/sendmail` from busybox assumes a SMTP relay is on `127.0.0.1:25`.  
 Be sure to provide it if you need built-in e-mail notifications.
+
+### Customization
+
+You may want to include additional software to your custom Docker image. Example:
+
+```dockerfile
+FROM chillum/jsonmon
+USER root
+RUN ["apk", "--no-cache", "add", "nodejs"]
+USER nobody
+```
