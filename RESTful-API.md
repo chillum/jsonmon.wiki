@@ -33,7 +33,7 @@ Prior to 2.0 this was `GET /`
   flickered between failed and non-failed status.  
   If the check is up all the time since application (re)started, there is no `since` field
 
-  Please note that `Z` in time stamps indicates UTC, otherwise it's UTC offset.
+  Please note that `Z` in timestamps indicates UTC, otherwise it's UTC offset.
 
 ### GET /version
 
