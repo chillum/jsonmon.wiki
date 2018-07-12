@@ -13,12 +13,12 @@ Prior to 2.0 this was `GET /`
   {
     "web": "http://192.168.6.1",
     "failed": false,
-    "since": "2015-07-10T22:12:49+03:00"
+    "since": "2018-07-10T22:12:49+03Z"
   },
   {
     "shell": "ping -t 1 192.168.6.1",
     "failed": true,
-    "since": "2015-07-10T22:12:54+03:00"
+    "since": "2018-07-10T22:12:54+03Z"
   }
 ]
 ```
@@ -37,8 +37,8 @@ Prior to 2.0 this was `GET /`
 
 ```json
 {
-  "jsonmon": "3.0.1",
-  "runtime": "go1.6.3",
+  "jsonmon": "3.1.7",
+  "runtime": "go1.10.3",
   "os": "darwin",
   "arch": "amd64"
 }
