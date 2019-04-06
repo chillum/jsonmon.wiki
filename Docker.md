@@ -3,7 +3,7 @@ jsonmon's [Docker image](https://hub.docker.com/r/chillum/jsonmon) contains Alpi
 ### Usage
 * Create a [configuration file](https://github.com/chillum/jsonmon/wiki/Configuration) at `/srv/jsonmon/config.yml`.  
   You may want to put additional scripts to `/srv/jsonmon` as well.
-* `docker run -p 3000:3000 --rm -v /srv/jsonmon:/etc/jsonmon chillum/jsonmon`
+* `docker run -p 3000:3000 --rm -v /srv/jsonmon:/etc/jsonmon chillum/jsonmon:3`
 
 ### Mail notifications
 `/usr/sbin/sendmail` from busybox assumes a SMTP relay is on `127.0.0.1:25`.  
