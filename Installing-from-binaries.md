@@ -1,8 +1,8 @@
 * Configure a MTA (Postfix, Exim) to deliver your mail, if you need mail notifications
 * Download jsonmon for your system:
-  * Linux: [x86-64](https://github.com/chillum/jsonmon/releases/download/v3.1.10/linux_amd64.zip), [i386](https://github.com/chillum/jsonmon/releases/download/v3.1.10/linux_386.zip) or [ARM](https://github.com/chillum/jsonmon/releases/download/v3.1.10/linux_arm.zip) (v7 or later)
-  * [macOS](https://github.com/chillum/jsonmon/releases/download/v3.1.10/mac.zip) (10.10 or greater)
-  * [Windows](https://github.com/chillum/jsonmon/releases/download/v3.1.10/windows.zip) ([beta](https://github.com/chillum/jsonmon/wiki/Windows-(beta)))
+  * Linux: [x86-64](https://github.com/chillum/jsonmon/releases/download/v3.1.11/linux_amd64.zip), [i386](https://github.com/chillum/jsonmon/releases/download/v3.1.11/linux_386.zip) or [ARM](https://github.com/chillum/jsonmon/releases/download/v3.1.11/linux_arm.zip) (v7 or later)
+  * [macOS](https://github.com/chillum/jsonmon/releases/download/v3.1.11/mac.zip) (10.10 or greater)
+  * [Windows](https://github.com/chillum/jsonmon/releases/download/v3.1.11/windows.zip) ([beta](https://github.com/chillum/jsonmon/wiki/Windows-(beta)))
 * Create a [configuration file](https://github.com/chillum/jsonmon/wiki/Configuration) at `config.yml`
 * Launch it:
   * Try `jsonmon config.yml` to assure, everything works
