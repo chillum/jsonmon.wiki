@@ -14,7 +14,7 @@ Be sure to provide it if you need built-in e-mail notifications.
 You may want to include additional software to your custom Docker image. Like this:
 
 ```dockerfile
-FROM chillum/jsonmon:3
+FROM chillum/jsonmon
 USER root
 RUN ["apk", "--no-cache", "add", "nodejs"]
 USER nobody
