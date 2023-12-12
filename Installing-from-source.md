@@ -1,7 +1,7 @@
 * Supported platform: Unix (we use `/bin/sh` and `/usr/sbin/sendmail`)
 * Configure a MTA (Postfix, Exim) to deliver your mail, if you need mail notifications
 * Install [Git](http://git-scm.com/download)
-* Install [Go runtime](http://golang.org/doc/install) (1.10 and up are supported)
+* Install [Go runtime](http://golang.org/doc/install) (1.18 and up are supported)
 * `go get -u github.com/chillum/jsonmon`
 * Create a [configuration file](https://github.com/chillum/jsonmon/wiki/Configuration) at `config.yml`
 * Launch it:
